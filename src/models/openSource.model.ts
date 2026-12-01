@@ -37,6 +37,7 @@ export interface ContributionType {
 export interface PullRequest {
 	number: number;
 	title: string;
+	summary?: string; // Qué logró el cambio, sin siglas ni jerga, para quien no programa
 	url: string;
 	status: 'merged' | 'closed' | 'open';
 	mergeDate?: Date;
