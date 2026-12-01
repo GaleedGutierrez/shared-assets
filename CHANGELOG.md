@@ -6,6 +6,16 @@
 Este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/). Antes de
 `1.0.0`, un cambio de versión menor (`0.x.0`) puede romper la API.
 
+## 0.7.0
+
+### Novedades
+
+- `PullRequest.summary` (opcional): qué logró el cambio, en lenguaje llano, para
+  quien no programa. Los sitios lo muestran en lugar de `title`, que sigue
+  siendo el título del pull request.
+- La contribución a La Velada Web Oficial tiene su `summary`: "Fuente de
+  respaldo ajustada para que el texto no salte mientras carga la tipografía."
+
 ## 0.6.2
 
 ### Correcciones
