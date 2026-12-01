@@ -6,7 +6,7 @@ export const freelanceProjects: FreelanceProject[] = [
 		id: 0,
 		title: 'YouTube Downloader',
 		description:
-			'Aplicación web para descargar videos y audio de YouTube en diferentes calidades.',
+			'Aplicación web con la que un DJ descarga el video o el audio de YouTube, sin publicidad y con el título del video como nombre de archivo.',
 		client: {
 			industry: 'Música y entretenimiento',
 			companySize: 'entrepreneur',
@@ -41,14 +41,24 @@ export const freelanceProjects: FreelanceProject[] = [
 		endDate: new Date('2024-09-06'),
 		status: 'completed',
 		results: {
-			metrics: ['Interfaz intuitiva y fácil de usar'],
-			businessImpact: ['Aumento de la productividad'],
+			metrics: [],
+			businessImpact: [
+				'El cliente descarga su música sin publicidad y sin pasar por sitios de terceros.',
+				'Cada archivo llega con el título del video y ya no hay que renombrarlo.',
+			],
 			technicalAchievements: [
-				'Implementación de un sistema de descarga eficiente',
+				'Pruebas E2E con Playwright sobre el flujo de descarga.',
 			],
 		},
-		challenges: ['Implementación de yt-dlp'],
-		solutions: ['Consulta de la documentación de yt-dlp'],
+		challenges: [
+			'Los descargadores gratuitos que usaba el cliente, un DJ, llenaban la pantalla de publicidad.',
+			'Los archivos llegaban con el nombre del sitio de descarga en lugar del título del video.',
+			'Algunas descargas traían virus.',
+		],
+		solutions: [
+			'Una aplicación propia en React, sin publicidad, donde el cliente elige video o solo audio y la calidad.',
+			'Un servidor en Node y Express que descarga con yt-dlp directo desde YouTube y nombra el archivo con el título del video.',
+		],
 		lessons: ['La importancia de las pruebas E2E'],
 		isPrivate: true,
 		isHighlighted: false,
