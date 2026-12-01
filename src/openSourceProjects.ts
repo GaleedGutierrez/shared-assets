@@ -20,6 +20,8 @@ export const openSourceProjects: OpenSourceProject[] = [
 			{
 				number: 1004,
 				title: 'Se agregó una fuente de respaldo para reducir el parpadeo de texto sin estilo (FOUT)',
+				summary:
+					'Fuente de respaldo ajustada para que el texto no salte mientras carga la tipografía.',
 				url: 'https://github.com/midudev/la-velada-web-oficial/pull/1004',
 				status: 'merged',
 				mergeDate: new Date('2024-03-20'),
