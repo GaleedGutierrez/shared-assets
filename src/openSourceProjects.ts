@@ -26,7 +26,7 @@ export const openSourceProjects: OpenSourceProject[] = [
 				status: 'merged',
 				mergeDate: new Date('2024-03-20'),
 				description:
-					'Se agregó la variable --font-fallback en @theme con “Adjusted Arial Fallback”, una versión de Arial ajustada con size-adjust y ascent-override. Así, la fuente de respaldo mantiene proporciones más parecidas a las de Anisette y se reduce el parpadeo de texto sin estilo (FOUT).',
+					'Agregué la variable --font-fallback en @theme con “Adjusted Arial Fallback”, una versión de Arial ajustada con size-adjust y ascent-override. Así, la fuente de respaldo mantiene proporciones más parecidas a las de Anisette y se reduce el parpadeo de texto sin estilo (FOUT).',
 				type: {
 					type: 'performance',
 					impact: 'minor',
