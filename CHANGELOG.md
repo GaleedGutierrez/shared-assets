@@ -6,6 +6,15 @@
 Este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/). Antes de
 `1.0.0`, un cambio de versión menor (`0.x.0`) puede romper la API.
 
+## 0.7.3
+
+### Correcciones
+
+- Las descripciones de los proyectos personales son texto plano: los emojis ya
+  no vienen envueltos en `<span aria-hidden="true" tabindex="-1">`. Los sitios
+  que las mostraban como texto pintaban los tags en pantalla. Ocultar los emojis
+  a los lectores de pantalla queda a cargo de cada sitio.
+
 ## 0.7.2
 
 ### Correcciones

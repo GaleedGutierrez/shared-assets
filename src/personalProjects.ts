@@ -101,7 +101,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Lista de tareas en JavaScript sin frameworks que guarda los pendientes en el navegador. <span aria-hidden="true" tabindex="-1">📄</span>',
+			'Lista de tareas en JavaScript sin frameworks que guarda los pendientes en el navegador. 📄',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/27/my-day-app-js/',
@@ -135,7 +135,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Póster en homenaje a la tipografía Helvetica Neue, maquetado con CSS Grid. <span aria-hidden="true" tabindex="-1">🖌️</span>',
+			'Póster en homenaje a la tipografía Helvetica Neue, maquetado con CSS Grid. 🖌️',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/26/helvetica-neue/',
@@ -170,7 +170,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Landing page responsive de Apeperia <span aria-hidden="true" tabindex="-1">🚀</span>, una startup que desarrolla aplicaciones móviles y web.',
+			'Landing page responsive de Apeperia 🚀, una startup que desarrolla aplicaciones móviles y web.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/25/apeperia/',
@@ -205,7 +205,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Hice accesible <span aria-hidden="true" tabindex="-1">🚀</span> el portafolio de Juliana Gómez, que al principio casi no lo era. <span aria-hidden="true" tabindex="-1">🌐</span>',
+			'Hice accesible 🚀 el portafolio de Juliana Gómez, que al principio casi no lo era. 🌐',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/24/mi-portafolio-juliana-gomez/',
@@ -238,7 +238,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Página con temática de LEGO <span aria-hidden="true" tabindex="-1">🚀</span> donde practiqué distintas animaciones con CSS. <span aria-hidden="true" tabindex="-1">🎨</span>',
+			'Página con temática de LEGO 🚀 donde practiqué distintas animaciones con CSS. 🎨',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/23/lego/',
@@ -273,7 +273,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Catálogo <span aria-hidden="true" tabindex="-1">🌐</span> de personajes de “Rick y Morty” <span aria-hidden="true" tabindex="-1">🧪</span> con los datos de rickandmortyapi.com.',
+			'Catálogo 🌐 de personajes de “Rick y Morty” 🧪 con los datos de rickandmortyapi.com.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/22/rick-and-morty-api/',
@@ -308,7 +308,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Encripta y desencripta texto <span aria-hidden="true" tabindex="-1">📋</span> cambiando cada vocal por una palabra clave <span aria-hidden="true" tabindex="-1">🔡</span>.',
+			'Encripta y desencripta texto 📋 cambiando cada vocal por una palabra clave 🔡.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/21/encriptador-de-texto/',
@@ -343,7 +343,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Página de enlaces estilo link in bio <span aria-hidden="true" tabindex="-1">🔗</span>, con accesos a redes sociales <span aria-hidden="true" tabindex="-1">📱</span> y a otros sitios <span aria-hidden="true" tabindex="-1">💡</span>.',
+			'Página de enlaces estilo link in bio 🔗, con accesos a redes sociales 📱 y a otros sitios 💡.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/20/link-in-bio/',
@@ -377,7 +377,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Catálogo de películas <span aria-hidden="true" tabindex="-1">🎥</span> con datos de The Movie DB <span aria-hidden="true" tabindex="-1">🍿</span>. Podés buscar por nombre o categoría y ver las más populares <span aria-hidden="true" tabindex="-1">🚀</span>.',
+			'Catálogo de películas 🎥 con datos de The Movie DB 🍿. Podés buscar por nombre o categoría y ver las más populares 🚀.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/19/platzi-movies/',
@@ -414,7 +414,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Juego en el que llevás a un programador <span aria-hidden="true" tabindex="-1">👨‍💻</span> hasta la meta <span aria-hidden="true" tabindex="-1">✅</span> esquivando los bugs <span aria-hidden="true" tabindex="-1">👾</span> del camino.',
+			'Juego en el que llevás a un programador 👨‍💻 hasta la meta ✅ esquivando los bugs 👾 del camino.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/18/platziv-juego-online/',
