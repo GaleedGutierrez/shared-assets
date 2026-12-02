@@ -31,7 +31,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Proyecto integrador de la carrera de Analista Programador Universitario, desarrollado con React y TypeScript. Incluye funcionalidades de autenticación y gestión de productos.',
+			'Tienda online del trabajo integrador de Analista Programador Universitario: inicio de sesión, favoritos y carga, edición y borrado de productos.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/29/shop-co/',
@@ -66,7 +66,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Aplicación web para gestionar tareas: permite registrarlas y filtrarlas, tiene una interfaz amigable y maneja el estado con Hooks y Context.',
+			'Lista de tareas para registrar y filtrar pendientes. Maneja el estado con Hooks y Context.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/28/to-do-app-react/',
@@ -101,7 +101,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Creación de las funcionalidades de una to-do list con persistencia de datos. <span aria-hidden="true" tabindex="-1">📄</span>',
+			'Lista de tareas en JavaScript sin frameworks que guarda los pendientes en el navegador. <span aria-hidden="true" tabindex="-1">📄</span>',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/27/my-day-app-js/',
@@ -135,7 +135,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Creación de un póster elegante con CSS Grid que destaca la versatilidad y la fama de la fuente Helvetica Neue, un ícono del mundo del diseño. <span aria-hidden="true" tabindex="-1">🖌️</span>',
+			'Póster en homenaje a la tipografía Helvetica Neue, maquetado con CSS Grid. <span aria-hidden="true" tabindex="-1">🖌️</span>',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/26/helvetica-neue/',
@@ -170,7 +170,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Landing page de Apeperia <span aria-hidden="true" tabindex="-1">🚀</span>, una empresa emergente que innova en la forma de comprar y crear aplicaciones móviles y web.',
+			'Landing page responsive de Apeperia <span aria-hidden="true" tabindex="-1">🚀</span>, una startup que desarrolla aplicaciones móviles y web.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/25/apeperia/',
@@ -205,7 +205,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'En este proyecto <span aria-hidden="true" tabindex="-1">🚀</span> se mejoró el portafolio de Juliana Gómez, que pasó de tener una accesibilidad casi nula a tener una buena accesibilidad. <span aria-hidden="true" tabindex="-1">🌐</span>',
+			'Hice accesible <span aria-hidden="true" tabindex="-1">🚀</span> el portafolio de Juliana Gómez, que al principio casi no lo era. <span aria-hidden="true" tabindex="-1">🌐</span>',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/24/mi-portafolio-juliana-gomez/',
@@ -238,7 +238,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'En este proyecto <span aria-hidden="true" tabindex="-1">🚀</span> creé una página web con temática de LEGO y usé diferentes técnicas de animación para darle vida y dinamismo al sitio. <span aria-hidden="true" tabindex="-1">🎨</span>',
+			'Página con temática de LEGO <span aria-hidden="true" tabindex="-1">🚀</span> donde practiqué distintas animaciones con CSS. <span aria-hidden="true" tabindex="-1">🎨</span>',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/23/lego/',
@@ -273,7 +273,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Web <span aria-hidden="true" tabindex="-1">🌐</span> que usa la API de rickandmortyapi.com para ver los detalles de los personajes de “Rick y Morty” <span aria-hidden="true" tabindex="-1">🧪</span>.',
+			'Catálogo <span aria-hidden="true" tabindex="-1">🌐</span> de personajes de “Rick y Morty” <span aria-hidden="true" tabindex="-1">🧪</span> con los datos de rickandmortyapi.com.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/22/rick-and-morty-api/',
@@ -308,7 +308,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Encriptación y desencriptación de texto <span aria-hidden="true" tabindex="-1">📋</span> con un algoritmo de sustitución de vocales <span aria-hidden="true" tabindex="-1">🔡</span>.',
+			'Encripta y desencripta texto <span aria-hidden="true" tabindex="-1">📋</span> cambiando cada vocal por una palabra clave <span aria-hidden="true" tabindex="-1">🔡</span>.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/21/encriptador-de-texto/',
@@ -343,7 +343,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Ejemplo de un link in bio <span aria-hidden="true" tabindex="-1">🔗</span>: una página con enlaces a redes sociales <span aria-hidden="true" tabindex="-1">📱</span> y a otros sitios de interés <span aria-hidden="true" tabindex="-1">💡</span>.',
+			'Página de enlaces estilo link in bio <span aria-hidden="true" tabindex="-1">🔗</span>, con accesos a redes sociales <span aria-hidden="true" tabindex="-1">📱</span> y a otros sitios <span aria-hidden="true" tabindex="-1">💡</span>.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/20/link-in-bio/',
@@ -377,7 +377,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Descubre y disfruta de las mejores películas <span aria-hidden="true" tabindex="-1">🎥</span> con esta web que te permite buscar por nombre o categoría y ver las más populares <span aria-hidden="true" tabindex="-1">🚀</span> usando la API de The Movie DB <span aria-hidden="true" tabindex="-1">🍿</span>.',
+			'Catálogo de películas <span aria-hidden="true" tabindex="-1">🎥</span> con datos de The Movie DB <span aria-hidden="true" tabindex="-1">🍿</span>. Podés buscar por nombre o categoría y ver las más populares <span aria-hidden="true" tabindex="-1">🚀</span>.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/19/platzi-movies/',
@@ -414,7 +414,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'El juego trata de un programador <span aria-hidden="true" tabindex="-1">👨‍💻</span> que tiene que llegar a su meta <span aria-hidden="true" tabindex="-1">✅</span> esquivando los bugs <span aria-hidden="true" tabindex="-1">👾</span> que se encuentra en el camino.',
+			'Juego en el que llevás a un programador <span aria-hidden="true" tabindex="-1">👨‍💻</span> hasta la meta <span aria-hidden="true" tabindex="-1">✅</span> esquivando los bugs <span aria-hidden="true" tabindex="-1">👾</span> del camino.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/18/platziv-juego-online/',
@@ -451,7 +451,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Página que consume una API REST de gatitos y permite agregarlos a favoritos o quitarlos.',
+			'Galería de gatitos que trae las fotos de una API REST y te deja guardarlas en favoritos o quitarlas.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/17/michi-app/',
@@ -487,7 +487,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Página para calcular el perímetro y el área de una figura geométrica.',
+			'Calculadora del perímetro y el área de figuras geométricas.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/16/figura-geometricas/',
@@ -557,7 +557,7 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Una pequeña animación con el perrito Cheems.',
+		description: 'Animación del perrito Cheems hecha con CSS.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/14/animationland/',
@@ -687,7 +687,7 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Página web para un restaurante.',
+		description: 'Página web de una hamburguesería.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/10/steam-burger/',
@@ -751,7 +751,7 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Un clon de la página principal de Wikipedia.',
+		description: 'Clon de la portada de Wikipedia.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/8/wikipedia-clone/',
@@ -780,7 +780,7 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Un clon de la clásica página de búsqueda de Google.',
+		description: 'Clon de la página de búsqueda de Google.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/7/google-clone/',
@@ -808,7 +808,7 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Una pequeña granja donde puedes mover a un cerdo.',
+		description: 'Granja en la que movés a un cerdo con el teclado.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/6/villa-platzi/',
@@ -954,8 +954,7 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description:
-			'Página web para presentar los proyectos de Leonidas Esteban.',
+		description: 'Portafolio con los proyectos de Leonidas Esteban.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/1/portfolio-leonidas-esteban/',
@@ -982,7 +981,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Mi primer proyecto web: una tienda de gatitos muy simple que usa PayPal para procesar los pagos.',
+			'Mi primer proyecto web: una tienda de gatitos sencilla que cobra con PayPal.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/0/brand/',

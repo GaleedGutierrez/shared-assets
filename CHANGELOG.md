@@ -6,6 +6,19 @@
 Este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/). Antes de
 `1.0.0`, un cambio de versión menor (`0.x.0`) puede romper la API.
 
+## 0.7.2
+
+### Correcciones
+
+- Las descripciones de 21 proyectos personales dicen qué es cada proyecto y qué
+  hace, sin relleno ("elegante", "interfaz amigable", "darle vida y dinamismo")
+  y en voseo en lugar de tuteo ("Descubre", "puedes"). Shop.co y My Day App
+  cuentan lo que hacen de verdad: inicio de sesión, favoritos y productos;
+  pendientes guardados en el navegador.
+- La descripción de la contribución a La Velada Web Oficial está en primera
+  persona: "Agregué la variable…". El `summary` no cambia: los sitios también lo
+  muestran en tercera persona.
+
 ## 0.7.1
 
 ### Correcciones
