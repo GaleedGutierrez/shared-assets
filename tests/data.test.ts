@@ -92,6 +92,14 @@ describe.each(collections)('%s', (_, projects) => {
 		}
 	});
 
+	it('keeps descriptions as plain text, without HTML tags', () => {
+		for (const project of projects) {
+			expect(project.description, `id ${project.id}`).not.toMatch(
+				/<[^>]+>/,
+			);
+		}
+	});
+
 	it('lists each technology once', () => {
 		for (const project of projects) {
 			const ids = project.technologies.map((technology) => technology.id);
