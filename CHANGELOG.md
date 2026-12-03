@@ -6,6 +6,14 @@
 Este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/). Antes de
 `1.0.0`, un cambio de versión menor (`0.x.0`) puede romper la API.
 
+## 0.7.4
+
+### Correcciones
+
+- Los títulos de My Day App, Mi portafolio y Platziv separan el nombre de su
+  aclaración con una raya ("My Day App – JS") en lugar de un guion con
+  espacios.
+
 ## 0.7.3
 
 ### Correcciones
