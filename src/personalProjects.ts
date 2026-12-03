@@ -73,7 +73,7 @@ export const personalProjects: PersonalProject[] = [
 	},
 	{
 		id: 27,
-		title: 'My Day App - JS',
+		title: 'My Day App – JS',
 		technologies: [
 			technologies.javascript,
 			technologies.html,
@@ -177,7 +177,7 @@ export const personalProjects: PersonalProject[] = [
 	},
 	{
 		id: 24,
-		title: 'Mi portafolio - Juliana Gómez',
+		title: 'Mi portafolio – Juliana Gómez',
 		technologies: [
 			technologies.typescript,
 			technologies.sass,
@@ -384,7 +384,7 @@ export const personalProjects: PersonalProject[] = [
 	},
 	{
 		id: 18,
-		title: 'Platziv - Juego online',
+		title: 'Platziv – Juego online',
 		technologies: [
 			technologies.pug,
 			technologies.sass,
