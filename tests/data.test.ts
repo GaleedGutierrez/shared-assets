@@ -100,6 +100,12 @@ describe.each(collections)('%s', (_, projects) => {
 		}
 	});
 
+	it('separates title parts with an en dash, not a spaced hyphen', () => {
+		for (const project of projects) {
+			expect(project.title, `id ${project.id}`).not.toContain(' - ');
+		}
+	});
+
 	it('lists each technology once', () => {
 		for (const project of projects) {
 			const ids = project.technologies.map((technology) => technology.id);
