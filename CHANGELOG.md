@@ -11,8 +11,7 @@ Este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/). Antes de
 ### Correcciones
 
 - Los títulos de My Day App, Mi portafolio y Platziv separan el nombre de su
-  aclaración con una raya ("My Day App – JS") en lugar de un guion con
-  espacios.
+  aclaración con una raya ("My Day App – JS") en lugar de un guion con espacios.
 
 ## 0.7.3
 
