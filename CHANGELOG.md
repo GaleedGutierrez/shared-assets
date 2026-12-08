@@ -6,6 +6,13 @@
 Este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/). Antes de
 `1.0.0`, un cambio de versión menor (`0.x.0`) puede romper la API.
 
+## 0.10.0
+
+### Features
+
+- Astro joins the technology catalog, with the official monochrome icon from
+  astro.build/press: dark on light, white on dark.
+
 ## 0.9.1
 
 ### Fixes

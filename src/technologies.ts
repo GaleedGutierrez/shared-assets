@@ -8,6 +8,11 @@ import type { Technology, TechnologyId } from './models/shared.model.js';
  * `?raw` asset modules.
  */
 export const technologies: { readonly [Id in TechnologyId]: Technology<Id> } = {
+	astro: {
+		id: 'astro',
+		name: 'Astro',
+		icon: import('./assets/icons/technologies/astro/astro.svg?raw'),
+	},
 	css: {
 		id: 'css',
 		name: 'CSS',
