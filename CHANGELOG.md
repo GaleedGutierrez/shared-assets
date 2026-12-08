@@ -6,6 +6,15 @@
 Este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/). Antes de
 `1.0.0`, un cambio de versión menor (`0.x.0`) puede romper la API.
 
+## 0.9.1
+
+### Fixes
+
+- Ten lab project descriptions say what each project practiced: the layout
+  technique (CSS Grid, Pug and Sass, HTML and CSS) and, for the geometric shapes
+  generator, that it draws up to 400 shapes on a canvas. Two of them only
+  repeated the title.
+
 ## 0.9.0
 
 ### Features
