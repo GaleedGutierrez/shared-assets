@@ -1,4 +1,4 @@
-import type { Screenshot, Technology } from './shared.model.js';
+import type { Screenshot, Technology, Testimonial } from './shared.model.js';
 
 export interface ClientInfo {
 	// Datos públicos y generalizados
@@ -63,6 +63,7 @@ export interface FreelanceProject {
 	challenges: string[];
 	solutions: string[];
 	lessons: string[];
+	testimonials?: Testimonial[]; // Solo con permiso del cliente
 
 	// Solo para casos públicos
 	demoUrl?: string; // Solo si hay versión demo pública

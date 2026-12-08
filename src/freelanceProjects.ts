@@ -63,6 +63,13 @@ export const freelanceProjects: FreelanceProject[] = [
 		lessons: [
 			'yt-dlp cambia constantemente, y las pruebas E2E me permiten reacomodar el código más rápido cada vez que algo se rompe, hasta que la aplicación vuelve a funcionar.',
 		],
+		testimonials: [
+			{
+				author: 'Enrique',
+				role: 'DJ, Enrique Producciones',
+				text: 'Desde que tengo este programa ya no pierdo tiempo cambiando de nombre la música que descargo y ya no tengo miedo de descargar algún virus. El programa es muy intuitivo y fácil de usar.',
+			},
+		],
 		isPrivate: true,
 		isHighlighted: false,
 		tags: ['Downloader', 'YouTube'],

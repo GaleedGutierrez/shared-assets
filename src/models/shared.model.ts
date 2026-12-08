@@ -22,6 +22,19 @@ export interface ImageAsset {
 	format: ImageFormat;
 }
 
+/**
+ * Someone's words about the work, quoted exactly as they said them and
+ * published with their permission.
+ */
+export interface Testimonial {
+	/** The name they agreed to show, e.g. "Enrique". */
+	author: string;
+	/** Who they are to the reader, e.g. "DJ, Enrique Producciones". */
+	role: string;
+	/** Their exact words, without quotation marks. */
+	text: string;
+}
+
 /** An image loaded with a dynamic `import()`, resolved by the consumer. */
 export type LazyImage = Promise<{ default: ImageAsset }>;
 
