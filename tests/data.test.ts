@@ -130,6 +130,20 @@ describe.each(collections)('%s', (_, projects) => {
 	});
 });
 
+describe('freelance testimonials', () => {
+	it('stores the exact words, leaving the quotation marks to the sites', () => {
+		const texts = freelanceProjects.flatMap(({ testimonials = [] }) =>
+			testimonials.map(({ text }) => text),
+		);
+
+		expect(texts.length).toBeGreaterThan(0);
+
+		for (const text of texts) {
+			expect(text).not.toMatch(/^["“«]|["”»]$/u);
+		}
+	});
+});
+
 describe('technologies', () => {
 	it('keys each entry by its own id', () => {
 		for (const [key, technology] of Object.entries(technologies)) {

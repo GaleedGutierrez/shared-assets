@@ -1,4 +1,4 @@
-import type { Screenshot, Technology } from './shared.model.js';
+import type { Screenshot, Technology, Testimonial } from './shared.model.js';
 
 export interface RepositoryInfo {
 	owner: string; // "microsoft", "facebook", "vuejs"
@@ -69,11 +69,7 @@ export interface OpenSourceProject {
 	recognition?: {
 		mentions: string[]; // URLs de mentions, blog posts, etc.
 		awards?: string[]; // "Contributor of the Month", etc.
-		testimonials?: {
-			author: string;
-			role: string;
-			text: string;
-		}[];
+		testimonials?: Testimonial[];
 	};
 
 	// Aprendizajes
