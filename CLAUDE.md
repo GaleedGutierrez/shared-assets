@@ -25,9 +25,10 @@ npm run check-package  # publint + attw on the packed tarball; needs a build
 ```
 
 `tests/data.test.ts` validates the data: unique IDs, one PNG screenshot per
-entry named `<id>-…` and at least 1280px wide, `https` links, SVG icons,
-certificates sorted newest first with a JPEG diploma named after their year, and
-no unused assets. A file that is meant to stay unused goes in `KNOWN_UNUSED`.
+entry named `<id>-…`, a real PNG, 16:9 and at least 1280px wide, `https` links,
+SVG icons, certificates sorted newest first with a JPEG diploma named after
+their year, and no unused assets. A file that is meant to stay unused goes in
+`KNOWN_UNUSED`.
 
 Node version: `.nvmrc` pins 22.17.1, and every workflow reads it.
 

@@ -39,15 +39,25 @@ const resolveUrl = async (image: LazyImage): Promise<string> => {
 	return asset as unknown as string;
 };
 
+/** The eight bytes every PNG file starts with. */
+const PNG_SIGNATURE = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]);
+
 /**
  * Reads the pixel size from a PNG header (IHDR chunk), without decoding.
  * @param file - Absolute path to a PNG file.
- * @returns Width and height in pixels.
+ * @returns Whether the bytes are a PNG at all, then width and height in
+ * pixels.
  */
-const pngSize = (file: string): { width: number; height: number } => {
+const pngSize = (
+	file: string,
+): { isPng: boolean; width: number; height: number } => {
 	const header = readFileSync(file).subarray(0, 24);
 
-	return { width: header.readUInt32BE(16), height: header.readUInt32BE(20) };
+	return {
+		isPng: header.subarray(0, 8).equals(PNG_SIGNATURE),
+		width: header.readUInt32BE(16),
+		height: header.readUInt32BE(20),
+	};
 };
 
 const urlsOf = (project: object): string[] =>
@@ -62,7 +72,7 @@ describe.each(collections)('%s', (_, projects) => {
 		expect(new Set(ids).size).toBe(ids.length);
 	});
 
-	it('points each entry at one PNG screenshot named after its id', async () => {
+	it('points each entry at one 16:9 PNG screenshot named after its id', async () => {
 		const results = await Promise.all(
 			projects.map(async (project) => ({
 				id: project.id,
@@ -76,10 +86,15 @@ describe.each(collections)('%s', (_, projects) => {
 			expect(file.startsWith(`${id}-`), `id ${id}: ${file}`).toBe(true);
 			expect(path.extname(file), `id ${id}: ${file}`).toBe('.png');
 
-			const { width } = pngSize(path.join(ROOT, url));
+			const { isPng, width, height } = pngSize(path.join(ROOT, url));
 
+			expect(isPng, `id ${id}: ${file} is a PNG`).toBe(true);
 			expect(width, `id ${id} width`).toBeGreaterThanOrEqual(
 				MIN_SCREENSHOT_WIDTH,
+			);
+			// The sites frame every screenshot at 16:9.
+			expect(width * 9, `id ${id}: ${width}×${height} is 16:9`).toBe(
+				height * 16,
 			);
 		}
 	});
