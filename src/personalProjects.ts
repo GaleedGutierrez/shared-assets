@@ -31,7 +31,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Tienda online del trabajo integrador de Analista Programador Universitario: inicio de sesión, favoritos y carga, edición y borrado de productos.',
+			'Tienda online del trabajo integrador de Analista Programador Universitario, con inicio de sesión, rutas protegidas, favoritos y carga, edición y borrado de productos. Cada módulo separa dominio, aplicación e infraestructura (arquitectura hexagonal), y el estado global vive en Redux Toolkit.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/29/shop-co/',
@@ -101,7 +101,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Lista de tareas en JavaScript sin frameworks que guarda los pendientes en el navegador. 📄',
+			'Lista de tareas en JavaScript sin frameworks que guarda los pendientes en el navegador.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/27/my-day-app-js/',
@@ -135,7 +135,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Póster en homenaje a la tipografía Helvetica Neue, maquetado con CSS Grid. 🖌️',
+			'Póster en homenaje a la tipografía Helvetica Neue, maquetado con CSS Grid.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/26/helvetica-neue/',
@@ -170,7 +170,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Landing page responsive de Apeperia 🚀, una startup que desarrolla aplicaciones móviles y web.',
+			'Landing page responsive de Apeperia, una startup que desarrolla aplicaciones móviles y web.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/25/apeperia/',
@@ -205,7 +205,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Hice accesible 🚀 el portafolio de Juliana Gómez, que al principio casi no lo era. 🌐',
+			'Hice accesible el portafolio de Juliana Gómez, que al principio casi no lo era.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/24/mi-portafolio-juliana-gomez/',
@@ -238,7 +238,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Página con temática de LEGO 🚀 donde practiqué distintas animaciones con CSS. 🎨',
+			'Página con temática de LEGO donde practiqué distintas animaciones con CSS.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/23/lego/',
@@ -273,7 +273,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Catálogo 🌐 de personajes de “Rick y Morty” 🧪 con los datos de rickandmortyapi.com.',
+			'Catálogo de personajes de “Rick y Morty” con los datos de rickandmortyapi.com.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/22/rick-and-morty-api/',
@@ -308,7 +308,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Encripta y desencripta texto 📋 cambiando cada vocal por una palabra clave 🔡.',
+			'Encripta y desencripta texto cambiando cada vocal por una palabra clave.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/21/encriptador-de-texto/',
@@ -343,7 +343,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Página de enlaces estilo link in bio 🔗, con accesos a redes sociales 📱 y a otros sitios 💡.',
+			'Página de enlaces estilo link in bio, con accesos a redes sociales y a otros sitios.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/20/link-in-bio/',
@@ -377,7 +377,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Catálogo de películas 🎥 con datos de The Movie DB 🍿. Podés buscar por nombre o categoría y ver las más populares 🚀.',
+			'Catálogo de películas con datos de The Movie DB. Podés buscar por nombre o categoría y ver las más populares.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/19/platzi-movies/',
@@ -414,7 +414,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Juego en el que llevás a un programador 👨‍💻 hasta la meta ✅ esquivando los bugs 👾 del camino.',
+			'Juego en el que llevás a un programador hasta la meta esquivando los bugs del camino.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/18/platziv-juego-online/',
