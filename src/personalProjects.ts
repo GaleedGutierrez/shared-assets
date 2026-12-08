@@ -586,7 +586,8 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Maquetación de una página para un restaurante.',
+		description:
+			'Maquetación de una página para un restaurante con CSS Grid.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/13/check-the-best-food/',
@@ -655,7 +656,8 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Maquetación de una tienda online.',
+		description:
+			'Maquetación de las pantallas de una tienda online, con Pug y Sass.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/11/yard-sale/',
@@ -687,7 +689,7 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Página web de una hamburguesería.',
+		description: 'Página de una hamburguesería, maquetada con Pug y Sass.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/10/steam-burger/',
@@ -751,7 +753,8 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Clon de la portada de Wikipedia.',
+		description:
+			'Clon de la portada de Wikipedia, maquetado con HTML y CSS.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/8/wikipedia-clone/',
@@ -780,7 +783,8 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Clon de la página de búsqueda de Google.',
+		description:
+			'Clon de la página de búsqueda de Google, maquetado con HTML y CSS.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/7/google-clone/',
@@ -837,7 +841,8 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Generador de figuras geométricas.',
+		description:
+			'Una de mis primeras prácticas con JavaScript: dibuja en un canvas la cantidad de figuras que pide el usuario, hasta 400.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/5/generador-de-figuras-geometricas/',
@@ -869,7 +874,7 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Maquetación de un blog personal.',
+		description: 'Maquetación de un blog personal con Pug y Sass.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/4/my-blog/',
@@ -897,7 +902,8 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Maquetación de una web para reproducir videos.',
+		description:
+			'Maquetación de una web para reproducir videos con CSS Grid.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/3/platzi-video/',
@@ -925,7 +931,8 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Maquetación de una página de películas y series.',
+		description:
+			'Maquetación de una página de películas y series con CSS Grid.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/2/movie-es/',
@@ -954,7 +961,8 @@ export const personalProjects: PersonalProject[] = [
 				),
 			},
 		},
-		description: 'Portafolio con los proyectos de Leonidas Esteban.',
+		description:
+			'Réplica responsive del portafolio de Leonidas Esteban, maquetada con HTML y CSS.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/1/portfolio-leonidas-esteban/',
