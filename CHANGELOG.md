@@ -6,6 +6,15 @@
 Este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/). Antes de
 `1.0.0`, un cambio de versión menor (`0.x.0`) puede romper la API.
 
+## 0.9.0
+
+### Features
+
+- Freelance projects take optional `testimonials`: the client's exact words,
+  published with their permission. The new `Testimonial` type (`author`, `role`,
+  `text`) is shared with the open source `recognition.testimonials`.
+- YouTube Downloader quotes its client, Enrique (DJ, Enrique Producciones).
+
 ## 0.8.0
 
 ### Changes
