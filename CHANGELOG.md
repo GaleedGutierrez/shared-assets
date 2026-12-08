@@ -6,6 +6,17 @@
 Este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/). Antes de
 `1.0.0`, un cambio de versión menor (`0.x.0`) puede romper la API.
 
+## 0.10.1
+
+### Fixes
+
+- The YouTube Downloader case no longer says some downloads carried viruses: the
+  risk was there, the viruses were not. It names the client, adds the time lost
+  looking for a download site that still worked, and shortens the lesson.
+- The La Velada del Año summary says it was the owner's first open source
+  contribution, and its challenge says why the font jump matters: it is hard on
+  the eyes.
+
 ## 0.10.0
 
 ### Features
