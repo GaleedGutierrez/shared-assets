@@ -21,7 +21,7 @@ export const openSourceProjects: OpenSourceProject[] = [
 				number: 1004,
 				title: 'Se agregó una fuente de respaldo para reducir el parpadeo de texto sin estilo (FOUT)',
 				summary:
-					'Fuente de respaldo ajustada para que el texto no salte mientras carga la tipografía.',
+					'Mi primer aporte a un proyecto open source. Ajusté la fuente de respaldo para que el texto no salte mientras carga la tipografía.',
 				url: 'https://github.com/midudev/la-velada-web-oficial/pull/1004',
 				status: 'merged',
 				mergeDate: new Date('2025-03-20'),
@@ -53,7 +53,7 @@ export const openSourceProjects: OpenSourceProject[] = [
 			'Contribución a proyectos de código abierto',
 		],
 		challenges: [
-			'Mientras cargaba Anisette, la tipografía del sitio, el texto aparecía en la fuente del sistema y saltaba al cambiar de fuente (FOUT).',
+			'Mientras cargaba Anisette, la tipografía del sitio, el texto aparecía en la fuente del sistema y saltaba al cambiar de fuente (FOUT), algo que molesta a la vista.',
 		],
 		solutions: [
 			'Una variable --font-fallback en @theme con “Adjusted Arial Fallback”: Arial ajustada con size-adjust y ascent-override para acercarse a las proporciones de Anisette.',

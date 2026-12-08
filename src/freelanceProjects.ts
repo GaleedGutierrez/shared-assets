@@ -6,7 +6,7 @@ export const freelanceProjects: FreelanceProject[] = [
 		id: 0,
 		title: 'YouTube Downloader',
 		description:
-			'Aplicación web propia de un DJ para bajar el audio o el video de YouTube. Reemplaza a los sitios de descarga gratuitos, que lo llenaban de publicidad, y nombra cada archivo con el título del video.',
+			'App web que hice para Enrique, un DJ, para bajar el audio o el video de YouTube sin pasar por sitios de descarga llenos de publicidad. Cada archivo llega con el título del video.',
 		client: {
 			industry: 'Música y entretenimiento',
 			companySize: 'entrepreneur',
@@ -43,7 +43,7 @@ export const freelanceProjects: FreelanceProject[] = [
 		results: {
 			metrics: [],
 			businessImpact: [
-				'El cliente descarga su música sin pasar por sitios de terceros, así que ya no ve publicidad ni corre el riesgo de bajar un virus.',
+				'Enrique descarga su música sin pasar por sitios de terceros, así que ya no ve publicidad ni corre el riesgo de bajar un virus.',
 				'Cada archivo llega con el título del video y ya no hay que renombrarlo.',
 			],
 			technicalAchievements: [
@@ -51,9 +51,10 @@ export const freelanceProjects: FreelanceProject[] = [
 			],
 		},
 		challenges: [
-			'Los descargadores gratuitos que usaba el cliente, un DJ, llenaban la pantalla de publicidad.',
+			'Los sitios de descarga gratis que usaba Enrique estaban llenos de publicidad.',
+			'Cuando uno de esos sitios dejaba de andar, perdía tiempo buscando otro que funcionara.',
 			'Los archivos llegaban con el nombre del sitio de descarga en lugar del título del video.',
-			'Algunas descargas traían virus.',
+			'Cada sitio nuevo era un riesgo de bajarse un virus.',
 		],
 		solutions: [
 			'Una aplicación propia en React, sin publicidad, donde el cliente elige video o solo audio y la calidad.',
@@ -61,7 +62,7 @@ export const freelanceProjects: FreelanceProject[] = [
 			'Un servidor en Node y Express que descarga con yt-dlp directo desde YouTube, procesa el audio y el video con FFmpeg y nombra el archivo con el título del video.',
 		],
 		lessons: [
-			'yt-dlp cambia constantemente, y las pruebas E2E me permiten reacomodar el código más rápido cada vez que algo se rompe, hasta que la aplicación vuelve a funcionar.',
+			'yt-dlp cambia seguido y a veces rompe la descarga. Con las pruebas E2E encuentro qué se rompió y lo arreglo más rápido.',
 		],
 		testimonials: [
 			{
