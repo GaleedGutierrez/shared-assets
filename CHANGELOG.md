@@ -6,6 +6,26 @@
 Este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/). Antes de
 `1.0.0`, un cambio de versión menor (`0.x.0`) puede romper la API.
 
+## 0.8.0
+
+### Changes
+
+- Every project screenshot is 16:9 (1280×720 or 2560×1440). The 16:10 ones lost
+  their bottom tenth; two of them dropped a few rows of top margin instead, so a
+  heading stays whole. `10-steam.png` is now a real PNG (it was a JPEG). Sites
+  that frame screenshots at 16:10 now crop their sides.
+
+### Fixes
+
+- La Velada del Año: the pull request dates are from 2025, not 2024. The texts
+  tell the contribution (the adjusted fallback font, with before and after
+  videos) instead of describing the event.
+- YouTube Downloader: the ads and viruses came from the free download sites the
+  client used before. Adds the download history, FFmpeg, the Vitest server tests
+  and the real lesson behind the end-to-end tests.
+- Shop.co: describes its protected routes, hexagonal modules and Redux Toolkit.
+- Personal project descriptions have no emojis.
+
 ## 0.7.4
 
 ### Correcciones
