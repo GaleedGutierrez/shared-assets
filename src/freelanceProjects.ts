@@ -6,7 +6,7 @@ export const freelanceProjects: FreelanceProject[] = [
 		id: 0,
 		title: 'YouTube Downloader',
 		description:
-			'Aplicación web con la que un DJ descarga el video o el audio de YouTube, sin publicidad y con el título del video como nombre de archivo.',
+			'Aplicación web propia de un DJ para bajar el audio o el video de YouTube. Reemplaza a los sitios de descarga gratuitos, que lo llenaban de publicidad, y nombra cada archivo con el título del video.',
 		client: {
 			industry: 'Música y entretenimiento',
 			companySize: 'entrepreneur',
@@ -43,11 +43,11 @@ export const freelanceProjects: FreelanceProject[] = [
 		results: {
 			metrics: [],
 			businessImpact: [
-				'El cliente descarga su música sin publicidad y sin pasar por sitios de terceros.',
+				'El cliente descarga su música sin pasar por sitios de terceros, así que ya no ve publicidad ni corre el riesgo de bajar un virus.',
 				'Cada archivo llega con el título del video y ya no hay que renombrarlo.',
 			],
 			technicalAchievements: [
-				'Pruebas E2E con Playwright sobre el flujo de descarga.',
+				'Pruebas E2E con Playwright sobre el flujo de descarga y pruebas del servidor con Vitest.',
 			],
 		},
 		challenges: [
@@ -57,9 +57,12 @@ export const freelanceProjects: FreelanceProject[] = [
 		],
 		solutions: [
 			'Una aplicación propia en React, sin publicidad, donde el cliente elige video o solo audio y la calidad.',
-			'Un servidor en Node y Express que descarga con yt-dlp directo desde YouTube y nombra el archivo con el título del video.',
+			'Un historial de descargas que le muestra qué bajó.',
+			'Un servidor en Node y Express que descarga con yt-dlp directo desde YouTube, procesa el audio y el video con FFmpeg y nombra el archivo con el título del video.',
 		],
-		lessons: ['La importancia de las pruebas E2E'],
+		lessons: [
+			'yt-dlp cambia constantemente, y las pruebas E2E me permiten reacomodar el código más rápido cada vez que algo se rompe, hasta que la aplicación vuelve a funcionar.',
+		],
 		isPrivate: true,
 		isHighlighted: false,
 		tags: ['Downloader', 'YouTube'],

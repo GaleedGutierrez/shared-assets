@@ -6,7 +6,7 @@ export const openSourceProjects: OpenSourceProject[] = [
 		id: 0,
 		title: 'Web oficial de La Velada del Año',
 		description:
-			'La Velada del Año V es una competición de boxeo que enfrenta a streamers, creadores de contenido y otras celebridades.',
+			'Aporte a la web oficial de La Velada del Año V, el evento de boxeo entre streamers. Agregué una fuente de respaldo ajustada para que el texto no salte mientras carga la tipografía.',
 		repository: {
 			owner: 'midudev',
 			name: 'la-velada-web-oficial',
@@ -14,7 +14,7 @@ export const openSourceProjects: OpenSourceProject[] = [
 			language: 'TypeScript',
 		},
 		myRole: 'contributor',
-		startDate: new Date('2024-03-19'),
+		startDate: new Date('2025-03-19'),
 		technologies: [technologies.tailwindcss],
 		contributions: [
 			{
@@ -24,7 +24,7 @@ export const openSourceProjects: OpenSourceProject[] = [
 					'Fuente de respaldo ajustada para que el texto no salte mientras carga la tipografía.',
 				url: 'https://github.com/midudev/la-velada-web-oficial/pull/1004',
 				status: 'merged',
-				mergeDate: new Date('2024-03-20'),
+				mergeDate: new Date('2025-03-20'),
 				description:
 					'Agregué la variable --font-fallback en @theme con “Adjusted Arial Fallback”, una versión de Arial ajustada con size-adjust y ascent-override. Así, la fuente de respaldo mantiene proporciones más parecidas a las de Anisette y se reduce el parpadeo de texto sin estilo (FOUT).',
 				type: {
@@ -44,8 +44,8 @@ export const openSourceProjects: OpenSourceProject[] = [
 			filesChanged: 1,
 		},
 		impact: [
-			'Mejora en la experiencia del usuario al reducir el parpadeo de texto sin estilo (FOUT)',
-			'Optimización de la carga de fuentes',
+			'Mientras carga Anisette, el texto usa una Arial ajustada a sus proporciones, así que salta menos cuando llega la tipografía.',
+			'midudev revisó el cambio y lo aceptó al día siguiente.',
 		],
 		skills: [
 			'Optimización de rendimiento web',
@@ -53,16 +53,14 @@ export const openSourceProjects: OpenSourceProject[] = [
 			'Contribución a proyectos de código abierto',
 		],
 		challenges: [
-			'Entender el impacto del parpadeo de texto sin estilo (FOUT) en la experiencia del usuario',
-			'Identificar la mejor forma de implementar una fuente de respaldo efectiva',
+			'Mientras cargaba Anisette, la tipografía del sitio, el texto aparecía en la fuente del sistema y saltaba al cambiar de fuente (FOUT).',
 		],
 		solutions: [
-			'Implementación de una fuente de respaldo ajustada para reducir el parpadeo de texto sin estilo (FOUT)',
-			'Pruebas de rendimiento para asegurar una mejora en la carga de fuentes',
+			'Una variable --font-fallback en @theme con “Adjusted Arial Fallback”: Arial ajustada con size-adjust y ascent-override para acercarse a las proporciones de Anisette.',
+			'Grabé la carga del sitio antes y después del cambio, y sumé los dos videos al PR para mostrar la diferencia.',
 		],
 		lessons: [
-			'La importancia de las fuentes de respaldo en la experiencia del usuario',
-			'Cómo las pequeñas optimizaciones pueden tener un gran impacto en el rendimiento web',
+			'Cómo ajustar una fuente de respaldo con size-adjust y ascent-override para que encaje con la fuente principal y el texto no salte al cambiar.',
 		],
 		isActive: false,
 		isMaintainer: false,
