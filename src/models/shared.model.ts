@@ -56,6 +56,7 @@ export interface ImageCoursePlatform {
 export type Screenshot = LazyImage;
 
 export type TechnologyId =
+	| 'astro'
 	| 'css'
 	| 'express'
 	| 'html'
