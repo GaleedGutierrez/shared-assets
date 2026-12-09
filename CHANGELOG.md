@@ -6,6 +6,14 @@
 Este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/). Antes de
 `1.0.0`, un cambio de versión menor (`0.x.0`) puede romper la API.
 
+## 0.11.0
+
+### Features
+
+- The YouTube Downloader freelance project sets `caseStudyUrl` to its case page
+  on galeedgutierrez.com, so a site can link the private project's write-up
+  instead of a demo it doesn't have.
+
 ## 0.10.1
 
 ### Fixes
