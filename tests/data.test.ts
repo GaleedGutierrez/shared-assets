@@ -130,6 +130,20 @@ describe.each(collections)('%s', (_, projects) => {
 	});
 });
 
+describe('freelance case studies', () => {
+	it('links each project to its case page on galeedgutierrez.com', () => {
+		for (const { id, caseStudyUrl = '' } of freelanceProjects) {
+			const prefix = `https://galeedgutierrez.com/blog/freelance-projects/${String(id)}/`;
+
+			expect(caseStudyUrl, `id ${String(id)}`).toSatisfy(
+				(url: string) =>
+					url.startsWith(prefix) &&
+					/^[a-z\d-]+\/$/u.test(url.slice(prefix.length)),
+			);
+		}
+	});
+});
+
 describe('freelance testimonials', () => {
 	it('stores the exact words, leaving the quotation marks to the sites', () => {
 		const texts = freelanceProjects.flatMap(({ testimonials = [] }) =>
