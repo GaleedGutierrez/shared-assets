@@ -71,6 +71,8 @@ export const freelanceProjects: FreelanceProject[] = [
 				text: 'Desde que tengo este programa ya no pierdo tiempo cambiando de nombre la música que descargo y ya no tengo miedo de descargar algún virus. El programa es muy intuitivo y fácil de usar.',
 			},
 		],
+		caseStudyUrl:
+			'https://galeedgutierrez.com/blog/freelance-projects/0/youtube-downloader/',
 		isPrivate: true,
 		isHighlighted: false,
 		tags: ['Downloader', 'YouTube'],
