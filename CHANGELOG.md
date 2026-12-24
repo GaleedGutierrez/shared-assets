@@ -6,6 +6,13 @@
 Este proyecto sigue [Semantic Versioning](https://semver.org/lang/es/). Antes de
 `1.0.0`, un cambio de versión menor (`0.x.0`) puede romper la API.
 
+## 0.11.1
+
+### Fixes
+
+- The Shop.co description is short enough for a card: galeed.link clamps it to
+  three lines, which cut the previous one mid-word.
+
 ## 0.11.0
 
 ### Features
