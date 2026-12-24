@@ -31,7 +31,7 @@ export const personalProjects: PersonalProject[] = [
 			},
 		},
 		description:
-			'Tienda online del trabajo integrador de Analista Programador Universitario, con inicio de sesión, rutas protegidas, favoritos y carga, edición y borrado de productos. Cada módulo separa dominio, aplicación e infraestructura (arquitectura hexagonal), y el estado global vive en Redux Toolkit.',
+			'Tienda online con inicio de sesión, rutas protegidas, favoritos y gestión de productos. Usa arquitectura hexagonal y Redux Toolkit.',
 		author: 'Galeed Gutierrez',
 		blogPostUrl:
 			'https://galeedgutierrez.com/blog/personal-projects/29/shop-co/',
